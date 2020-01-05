@@ -30,3 +30,9 @@ source ~/.bashrc`
 
 ## Install terminator for multi window terminal
 `sudo apt get install terminator`
+
+This will complete the installation of ROS.
+
+Next install the packages for running the simulation of turtlebot3 in ROS.
+
+
