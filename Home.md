@@ -24,3 +24,9 @@ rosdep update`
 ## Environment setup
 `echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
 source ~/.bashrc`
+
+## Install dependencies for building packages
+`sudo apt install python-rosinstall python-rosinstall-generator python-wstool build-essential`
+
+## Install terminator for multi window terminal
+`sudo apt get install terminator`
