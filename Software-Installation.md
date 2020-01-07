@@ -22,14 +22,16 @@ Install Ubuntu 18.04 LTS for installation of ROS melodic
 rosdep update`
 
 ## Environment setup
-`echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
-source ~/.bashrc`
+```
+echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
 
 ## Install dependencies for building packages
 `sudo apt install python-rosinstall python-rosinstall-generator python-wstool build-essential`
 
 ## Install terminator for multi window terminal
-`sudo apt get install terminator`
+`sudo apt-get install terminator`
 
 This will complete the installation of ROS.
 
